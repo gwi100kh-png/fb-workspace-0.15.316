@@ -1,9 +1,9 @@
 {
   "name": "fb-workspace",
   "productName": "FB Workspace",
-  "version": "0.15.315",
+  "version": "0.15.316",
   "releaseDate": "2026-12-25",
-  "releaseNote": "Если Войти ничего не сделал или вылезло «Невозможно выполнить вход», страница обновляется и форма заполняется заново.",
+  "releaseNote": "Обновление страницы после ошибки входа больше не падает.",
   "description": "Local isolated browser profiles for macOS",
   "author": "FB Workspace",
   "private": true,

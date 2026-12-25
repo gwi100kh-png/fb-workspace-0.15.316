@@ -1771,7 +1771,7 @@ async function fbLoginMobileStart(accountData?:string){
      }
      reloads++;loginAttempts=0;loginSticky=false;manualLoginPrompt='';
      fbLoginSet(job,'waiting','Невозможно войти. Обновляем страницу и заполняем заново.');
-     await wc.reload().catch(()=>{});
+     try{wc.reload();}catch{}
      await new Promise(r=>setTimeout(r,1500));
      continue;
     }
@@ -1786,7 +1786,7 @@ async function fbLoginMobileStart(accountData?:string){
       }
       reloads++;loginAttempts=0;loginSticky=false;manualLoginPrompt='';
       fbLoginSet(job,'waiting','Вход не сдвинулся. Обновляем страницу и заполняем заново.');
-      await wc.reload().catch(()=>{});
+      try{wc.reload();}catch{}
       await new Promise(r=>setTimeout(r,1500));
       continue;
      }
